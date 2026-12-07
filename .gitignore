@@ -1,0 +1,7 @@
+# virtuální prostředí
+venv/
+# cache Pythonu
+__pycache__/
+*.pyc
+# natrénovaný model (vytvoří se při spuštění, nepatří do gitu)
+*.keras
